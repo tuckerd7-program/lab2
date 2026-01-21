@@ -9,6 +9,16 @@
 **/
  // TO-DO: You implement the PrintNameList function here.
 void PrintNameList(std::string nameArray[], int nameArraySize) {
+if (nameArraySize == 1) {
+std::cout << "The name is " << nameArray[0] << std::endl;
+}
+else {
+  std::cout << "The names are";
+  for (int idx = 0; idx<nameArraySize; idcx++) {
+    std::cout << nameArray[idx] << ", ";
+   }
+std::cout << std::endl;
+  }
 }
 
 /**
