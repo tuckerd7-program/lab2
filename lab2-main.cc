@@ -13,9 +13,12 @@ void PrintNameList(std::string nameArray[], int nameArraySize) {
 	std::cout << "The name is " << nameArray[0] << std::endl;
     }
 else {
-  std::cout << "The names are";
+  std::cout << "The names are ";
     for (int idx=0; idx<nameArraySize; idx++) {
     std::cout << nameArray[idx] << ", ";
+	if (idx < nameArraySize) {
+		std::cout << " and, " << nameArray[idx];
+	}
    }
    std::cout << std::endl;
   }
