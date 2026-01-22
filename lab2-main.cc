@@ -16,18 +16,18 @@ else {
   std::cout << "The names are ";
 //this is for the loop
     for (int idx=0; idx<nameArraySize; idx++) {
-  //this is so it appears a space everytime.
+       std::cout << nameArray[idx];
+//this is so it appears a space everytime.
    if (idx<nameArraySize - 1) {
-		    std::cout << nameArray[idx] << ", ";
+       std::cout << ", ";
 	}
 //adds the and at the last one.
-	  else {
-             std::cout << " and, " << nameArray[idx];
-
-   }
+     else {
+         std::cout << " and " << nameArray[idx];
+        }
+       }
    std::cout << std::endl;
   }
-}
 
 /**
  * Prompt the user for a name, get it, then return it. 
