@@ -14,11 +14,16 @@ void PrintNameList(std::string nameArray[], int nameArraySize) {
     }
 else {
   std::cout << "The names are ";
+//this is for the loop
     for (int idx=0; idx<nameArraySize; idx++) {
-    std::cout << nameArray[idx] << ", ";
-	if (idx<nameArraySize - 1) {
-		std::cout << nameArray[idx] << " and, ";
+  //this is so it appears a space everytime.
+   if (idx<nameArraySize - 1) {
+		    std::cout << nameArray[idx] << ", ";
 	}
+//adds the and at the last one.
+	  else {
+             std::cout << " and, " << nameArray[idx];
+
    }
    std::cout << std::endl;
   }
