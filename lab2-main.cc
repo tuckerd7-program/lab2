@@ -16,7 +16,7 @@ else {
   std::cout << "The names are ";
     for (int idx=0; idx<nameArraySize; idx++) {
     std::cout << nameArray[idx] << ", ";
-	for (idx=0; idx<nameArraySize - 1; idx++) {
+	if (idx<nameArraySize - 1) {
 		std::cout << " and, " << nameArray[idx];
 	}
    }
